@@ -2,11 +2,9 @@
 
 Analyse des **actes médicaux** et des **remboursements de l'Assurance Maladie** à partir des données publiques [Open DAMIR](https://www.data.gouv.fr/fr/datasets/open-damir-base-complete-sur-les-depenses-dassurance-maladie-inter-regimes/), avec restitution dans **Power BI**.
 
-> 🚧 Projet en cours
-
 ## 🧰 Stack
 
-`Python` · `pandas` · `openpyxl` · `DuckDB` · `Parquet` · `Power BI`
+`Python` · `pandas` · `openpyxl` · `Parquet` · `Power BI`
 
 ## 🎯 Objectif
 
@@ -38,7 +36,7 @@ Les données Open DAMIR sont codées (ex. `PSE_SPE_SNDS = 1`). Le script `parse_
 
 Elle permet d'afficher des libellés lisibles dans Power BI. Le script gère aussi un cas particulier : la variable `BEN_CMU_TOP`, dont les libellés changent en avril 2021.
 
-## 📊 Tableau de bord Power BI (conception)
+## 📊 Tableau de bord Power BI
 
 Voir [`docs/visuels_powerbi_t2_t3.md`](docs/visuels_powerbi_t2_t3.md) :
 - **Page T2** : évolution du volume d'actes (rupture COVID 2020), top spécialités, heatmap spécialité × année, flux prescripteur → exécutant…
@@ -54,12 +52,6 @@ python code/parse_damir_referentiel.py
 ```
 
 Le dictionnaire des variables est téléchargeable sur la page Open DAMIR de data.gouv.fr.
-
-## 🔜 Prochaines étapes
-
-- [ ] Pipeline DuckDB : lecture des fichiers mensuels Open DAMIR → parquets agrégés T2 et T3
-- [ ] Contrôles qualité des données
-- [ ] Tableau de bord Power BI et captures d'écran
 
 ## 📄 Données
 
